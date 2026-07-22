@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="700" y2="420">
+      <stop offset="0%" stop-color="#0a0a0f"/>
+      <stop offset="100%" stop-color="#12121a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="420" fill="url(#bg)" rx="12"/>
+
+  <!-- Title -->
+  <text x="350" y="36" text-anchor="middle" fill="#f0f0f5" font-size="18" font-weight="700">NexusAgent Architecture</text>
+
+  <!-- Frontend -->
+  <rect x="200" y="55" width="300" height="50" rx="8" fill="#1a1a26" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="350" y="85" text-anchor="middle" fill="#f0f0f5" font-size="13" font-weight="600">React Frontend</text>
+
+  <!-- Arrow -->
+  <line x1="350" y1="105" x2="350" y2="125" stroke="#6366f1" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="350" y="120" text-anchor="middle" fill="#9898a8" font-size="10">REST + SSE</text>
+
+  <!-- FastAPI -->
+  <rect x="150" y="130" width="400" height="45" rx="8" fill="#1a1a26" stroke="#2a2a3a" stroke-width="1"/>
+  <text x="350" y="158" text-anchor="middle" fill="#f0f0f5" font-size="13" font-weight="600">FastAPI Backend</text>
+
+  <!-- Orchestrator -->
+  <rect x="170" y="195" width="120" height="55" rx="8" fill="#6366f1" fill-opacity="0.15" stroke="#6366f1" stroke-width="1"/>
+  <text x="230" y="218" text-anchor="middle" fill="#818cf8" font-size="11" font-weight="600">Orchestrator</text>
+  <text x="230" y="235" text-anchor="middle" fill="#9898a8" font-size="9">Route &amp; Coordinate</text>
+
+  <!-- Agents -->
+  <rect x="310" y="195" width="120" height="55" rx="8" fill="#0ea5e9" fill-opacity="0.15" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="370" y="218" text-anchor="middle" fill="#0ea5e9" font-size="11" font-weight="600">5 Agents</text>
+  <text x="370" y="235" text-anchor="middle" fill="#9898a8" font-size="9">Specialized Roles</text>
+
+  <!-- Tools -->
+  <rect x="450" y="195" width="120" height="55" rx="8" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
+  <text x="510" y="218" text-anchor="middle" fill="#10b981" font-size="11" font-weight="600">Tool Registry</text>
+  <text x="510" y="235" text-anchor="middle" fill="#9898a8" font-size="9">6 Built-in Tools</text>
+
+  <!-- Memory -->
+  <rect x="240" y="275" width="120" height="55" rx="8" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="300" y="298" text-anchor="middle" fill="#8b5cf6" font-size="11" font-weight="600">Memory Store</text>
+  <text x="300" y="315" text-anchor="middle" fill="#9898a8" font-size="9">SQLite + Recall</text>
+
+  <!-- LLM -->
+  <rect x="380" y="275" width="120" height="55" rx="8" fill="#f59e0b" fill-opacity="0.15" stroke="#f59e0b" stroke-width="1"/>
+  <text x="440" y="298" text-anchor="middle" fill="#f59e0b" font-size="11" font-weight="600">LLM Provider</text>
+  <text x="440" y="315" text-anchor="middle" fill="#9898a8" font-size="9">OpenAI + Mock</text>
+
+  <!-- Agent pills -->
+  <rect x="60" y="355" width="90" height="28" rx="14" fill="#0ea5e9" fill-opacity="0.2" stroke="#0ea5e9" stroke-width="0.5"/>
+  <text x="105" y="374" text-anchor="middle" fill="#0ea5e9" font-size="10">= Research</text>
+
+  <rect x="160" y="355" width="90" height="28" rx="14" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-width="0.5"/>
+  <text x="205" y="374" text-anchor="middle" fill="#8b5cf6" font-size="10">=Ê Analyst</text>
+
+  <rect x="260" y="355" width="90" height="28" rx="14" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="0.5"/>
+  <text x="305" y="374" text-anchor="middle" fill="#10b981" font-size="10">=» Coder</text>
+
+  <rect x="360" y="355" width="90" height="28" rx="14" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-width="0.5"/>
+  <text x="405" y="374" text-anchor="middle" fill="#f59e0b" font-size="10">=Ë Planner</text>
+
+  <rect x="460" y="355" width="90" height="28" rx="14" fill="#ec4899" fill-opacity="0.2" stroke="#ec4899" stroke-width="0.5"/>
+  <text x="505" y="374" text-anchor="middle" fill="#ec4899" font-size="10"> Writer</text>
+
+  <!-- Connection lines -->
+  <line x1="230" y1="250" x2="300" y2="275" stroke="#2a2a3a" stroke-width="1"/>
+  <line x1="370" y1="250" x2="350" y2="275" stroke="#2a2a3a" stroke-width="1"/>
+  <line x1="510" y1="250" x2="440" y2="275" stroke="#2a2a3a" stroke-width="1"/>
+  <line x1="350" y1="175" x2="230" y2="195" stroke="#2a2a3a" stroke-width="1"/>
+  <line x1="350" y1="175" x2="370" y2="195" stroke="#2a2a3a" stroke-width="1"/>
+  <line x1="350" y1="175" x2="510" y2="195" stroke="#2a2a3a" stroke-width="1"/>
+</svg>
